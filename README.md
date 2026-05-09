@@ -80,7 +80,7 @@ adb reboot bootloader
 
 Flash CrDroid's built-in recovery:
 ```
-fastboot flash recovery D:\Download\crdroid\recovery.img
+fastboot flash recovery path\to\Download\crdroid\recovery.img
 ```
 
 Reboot into recovery:
